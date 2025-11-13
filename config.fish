@@ -24,7 +24,7 @@ if status is-interactive # Commands to run in interactive sessions can go here
     alias pu 'sudo pacman -Syuu'
     alias f 'fastfetch'
     alias yu 'yay -Syuu'
-    alias apt-get 'sudo pacman -S'
+    alias get 'sudo pacman -S'
     alias install 'yay -S'
     alias ls 'eza --icons'
     alias clear "printf '\033[2J\033[3J\033[1;1H'"
